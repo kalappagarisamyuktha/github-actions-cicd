@@ -5,7 +5,7 @@ jobs:
   code:
     runs-on: ubuntu-latest
     steps:
-      - name: clone the code
+      - name: Clone the code
         run: echo "cloning the code"
   build:
     runs-on: ubuntu-latest
