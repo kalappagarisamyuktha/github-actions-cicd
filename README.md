@@ -1,3 +1,3 @@
 #github-actions-cicd workflow
 
-# to create a github-action workflow we need '/github/workflows'
+## To create a github-action workflow we need '.github/workflows'
