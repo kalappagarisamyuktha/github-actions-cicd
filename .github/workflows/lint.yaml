@@ -11,3 +11,7 @@ jobs:
   steps:
     - name: clone/checkout the code
       uses: actions/checkout@v7
+# this step will install linter tool 
+    - name: Install python linter
+      run: pip install ruff
+      
