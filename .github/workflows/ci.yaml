@@ -19,6 +19,5 @@ jobs:
       - name: docker build and push image
         uses: docker/build-push-action@v6
         with:
-          context: .
           push: true
           tags: ${{ vars.DOCKERHUB_USERNAME }}/myapp:latest
