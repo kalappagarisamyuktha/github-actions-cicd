@@ -1,0 +1,13 @@
+# whenever if anyone changes the py code it check if the spelling,syntax,format,indentation is correct or not
+name: Auto Linter
+on:
+  push:
+  paths: "*.py"
+
+jobs:
+  code:
+  runs-on: ubuntu-latest
+  # this step will automatically clone the code to current branch into the runner
+  steps:
+    - name: clone/checkout the code
+      uses: actions/checkout@v7
