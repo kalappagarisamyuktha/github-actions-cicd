@@ -6,12 +6,12 @@ on:
 
 jobs:
   code:
-  runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
   # this step will automatically clone the code to current branch into the runner
-  steps:
-    - name: clone/checkout the code
-      uses: actions/checkout@v7
+    steps:
+      - name: clone/checkout the code
+        uses: actions/checkout@v7
 # this step will install linter tool 
-    - name: Install python linter
-      run: pip install ruff
+      - name: Install python linter
+        run: pip install ruff
       
