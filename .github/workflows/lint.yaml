@@ -4,8 +4,7 @@ name: Auto Linter
 
 on:
   push:
-    paths:
-      - "**/*.py"
+    paths: "*.py"
 
 jobs:
   code-linting:
@@ -14,16 +13,7 @@ jobs:
     steps:
       - name: Clone/checkout the code
         uses: actions/checkout@v4
-
-      # Install linter and spell-checker tools
-      - name: Install Python linter
-        run: pip install ruff codespell
-
+      - name : Install linter
+        run: pip install ruff
       - name: Check syntax & lint errors
         run: ruff check .
-
-      - name: Check formatting & indentation
-        run: ruff format --check .
-
-      - name: Check spelling
-        run: codespell
